@@ -89,7 +89,7 @@ A web-based event management platform designed to streamline event creation, man
 - 🥉 Secured 3rd Rank among MCA students in the Second Semester
 - ⭐ Achieved 5-Star SQL rating on HackerRank
 - 💡 Solved 200+ DSA problems across coding platforms
-- 🏅 Secured 1nd Rank among 150+ participants in a college technical competition
+- 🏅 Secured 1st Rank among 150+ participants in a college technical competition
 
 ---
 
